@@ -3,6 +3,7 @@
     + [Technologies](#technologies)
     + [Project structure](#file-structure)
     + [Naming convention](#naming-convention)
+    + [Git commitment](#git-commitment) 
  - [Backend](#backend)
     + [Database conventions](#database-conventions)
 
@@ -85,6 +86,13 @@ Naming convention: `prefix + UpperCamelCase`
 > prefix can be named `tr`. Prefix is mainly for usage directives in HTML
 > templates like name in JS is `trAccessLevel` into HTML template will be like
 > `tr-access-level`
+
+
+
+### Git commitment
+When commiting to GIT use [FRONT] or [BACK] prefixes for all commits to
+distinguish between two environments.
+
 
 
 
