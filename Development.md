@@ -1,0 +1,98 @@
+# Development
+
+## Table of contens
+ - [General](#generals)
+    + [Technologies](#technologies)
+    + [Project structure](#file-structure)
+    + [Naming convention](#naming-convention)
+ - [Backend](#backend)
+    + [Database conventions](#database-conventions)
+
+
+## General
+
+### Technologies
+
+ - Common
+    + CoffeeScript (JS sugar syntax)
+ - Frontend
+    + AngularJS
+    + JADE template engine
+    + Material Design (appearance)
+ - Backend
+    + Sequelize ORM database
+    + Node.js (ExpressJS Framework)
+
+### File structure
+
+```
+.
+├── backend
+│   ├── app.coffee
+│   ├── app.js
+│   ├── config
+│   ├── controllers
+│   ├── migrations
+│   ├── models
+│   └── routes
+├── build.config.coffee
+├── build.config.js
+├── frontend
+│   ├── app
+│   ├── assets
+│   ├── bower.json
+│   ├── build.config.coffee
+│   ├── common
+│   ├── .gitignore
+│   └── vendors_offline
+├── .git/
+├── .gitignore
+├── Gulpfile.js
+├── gulp_src
+│   ├── Gulpfile.coffee
+│   ├── tasks
+│   └── variables.coffee
+├── node_modules/
+├── package.json
+└── README.md
+```
+
+### Naming Convention
+
+##### Modules
+Naming convention for modules is `lowerCamelCase`
+
+Module names for dedicated, **single** element inside:
+
+ - Controllers: `project_name.controllers.lowerCamelCase`
+ - Services + Factories: `project_name.services.lowerCamelCase`
+ - Providers: `project_name.providers.lowerCamelCase`
+ - Directives: `project_name.directives.lowerCamelCase`
+
+Module names for **multiple** element inside:
+
+##### Controllers
+Naming convention `UpperCamelCase + Controller`
+
+##### Service
+Naming convention: `UpperCamelCase + Service`
+
+##### Providers
+Naming convention: `UpperCamelCase`
+
+##### Directives
+Naming convention: `prefix + UpperCamelCase`
+
+> `prefix` = for example project is called translation-manager so
+> prefix can be named `tr`. Prefix is mainly for usage directives in HTML
+> templates like name in JS is `trAccessLevel` into HTML template will be like
+> `tr-access-level`
+
+
+
+## Backend
+
+### Database conventions
+Database, Table and Column Naming Conventions?
+
+http://stackoverflow.com/questions/7662/database-table-and-column-naming-conventions
