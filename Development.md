@@ -1,5 +1,3 @@
-# Development
-
 ## Table of contens
  - [General](#generals)
     + [Technologies](#technologies)
