@@ -3,7 +3,8 @@
     + [Technologies](#technologies)
     + [Project structure](#file-structure)
     + [Naming convention](#naming-convention)
-    + [Git commitment](#git-commitment) 
+    + [Git commitment](#git-commitment)
+    + [Languages & localization](#languages--localization)
  - [Backend](#backend)
     + [Database conventions](#database-conventions)
 
@@ -93,6 +94,14 @@ Naming convention: `prefix + UpperCamelCase`
 When commiting to GIT use [FRONT] or [BACK] prefixes for all commits to
 distinguish between two environments.
 
+
+### Languages & localization
+
+In project we use IETF language tags to identify languages and its dialects. 
+
+More information about types of IETF codes:
+
+- full list of available codes: <http://data.okfn.org/data/core/language-codes#resource-ietf-language-tags>
 
 
 
