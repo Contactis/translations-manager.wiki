@@ -16,12 +16,15 @@
  - Common
     + CoffeeScript (JS sugar syntax)
  - Frontend
-    + AngularJS
+    + AngularJS 
     + JADE template engine
-    + Material Design (appearance)
+    + Bootstrap 3 (appearance)
  - Backend
+    + Node.js
+    + Loopback ([Angular SDK][loopback-angular-sdk-docs-webpage])
     + Sequelize ORM database
-    + Node.js (ExpressJS Framework)
+
+
 
 ### File structure
 
@@ -111,3 +114,6 @@ More information about types of IETF codes:
 Database, Table and Column Naming Conventions?
 
 http://stackoverflow.com/questions/7662/database-table-and-column-naming-conventions
+
+
+[loopback-angular-sdk-docs-webpage]: https://docs.strongloop.com/display/public/LB/AngularJS+JavaScript+SDK#AngularJSJavaScriptSDK-Delete
