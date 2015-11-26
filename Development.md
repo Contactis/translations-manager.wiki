@@ -97,6 +97,14 @@ Naming convention: `prefix + UpperCamelCase`
 When commiting to GIT use [FRONT] or [BACK] prefixes for all commits to
 distinguish between two environments.
 
+#### Switching between branches
+If you change a branch you probably want to:
+
+1.  `npm install` - install missing packages. We can pass removing `node_modules` directory, because download can take some time (many dependencies) and changes in there are not so frequent.
+2.  `rm vendor -rf && bower install` - remove previous packages and install new ones (it's important - frequent changes).
+3.  `gulp db:restore` - remove and seed database.
+4.  `gulp watch` - build project in development mode.
+
 
 ### Languages & localization
 
