@@ -67,10 +67,10 @@ Naming convention for modules is `lowerCamelCase`
 
 Module names for dedicated, **single** element inside:
 
- - Controllers: `project_name.controllers.lowerCamelCase`
- - Services + Factories: `project_name.services.lowerCamelCase`
- - Providers: `project_name.providers.lowerCamelCase`
- - Directives: `project_name.directives.lowerCamelCase`
+-   Providers: `project_name.providers.lowerCamelCase`
+-   Services + Factories: `project_name.services.lowerCamelCase`
+-   Controllers: `project_name.controllers.lowerCamelCase`
+-   Directives: `project_name.directives.lowerCamelCase`
 
 Module names for **multiple** element inside:
 
@@ -91,7 +91,7 @@ Naming convention: `prefix + UpperCamelCase`
 > templates like name in JS is `trAccessLevel` into HTML template will be like
 > `tr-access-level`
 
-#### Order of DI services
+#### Order of DI
 We want to implement unified order of writing DI modules into services/controllers/directives/filters ect. 
 
 - internal angular libraries ($q, $rootScope, $scope, $window, ...)
