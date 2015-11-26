@@ -91,7 +91,29 @@ Naming convention: `prefix + UpperCamelCase`
 > templates like name in JS is `trAccessLevel` into HTML template will be like
 > `tr-access-level`
 
+#### Order of DI services
+We want to implement unified order of writing DI modules into services/controllers/directives/filters ect. 
 
+- internal angular libraries ($q, $rootScope, $scope, $window, ...)
+- external angular libraries ($cookies, toastr, ...)
+- `lbService` database models (Account, Project, Languages, ProjectAccount, ...)
+- resolvers for view: (AllAccountsResolver, CurrentProjectResolver, ...) - `CamelCase` + `Resolver` na końcu
+- our modules: (HelperService, AuthorizationService, ...)
+
+Simple example:  
+
+```coffeescript
+angular.module[
+  'toastr'
+  'ngCookies'
+  'lbServices'
+  'helper'
+]
+
+.controller 'blabla', ($rootScope, $window, toastr, $cookies, Project, Account, ProjectAccount, AllAccountsResolver, CurrentProjectResolver, HelperService,) ->
+  ...
+  return
+```
 
 ### Git commitment
 When commiting to GIT use [FRONT] or [BACK] prefixes for all commits to
