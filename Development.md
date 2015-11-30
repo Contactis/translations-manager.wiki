@@ -137,6 +137,10 @@ More information about types of IETF codes:
 - full list of available codes: <http://data.okfn.org/data/core/language-codes#resource-ietf-language-tags>
 
 
+##### Pluralization
+
+More information about pluralization types used in project you can find at <http://unicode.org/repos/cldr-tmp/trunk/diff/supplemental/language_plural_rules.html>
+
 
 ## Backend
 
